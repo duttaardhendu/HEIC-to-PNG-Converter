@@ -1,0 +1,5 @@
+{
+  "name": "HEIC to PNG Converter",
+  "description": "A client-side web application to convert multiple HEIC/HEIF image files to PNG format. Select your files, convert them in your browser, and download the results.",
+  "requestFramePermissions": []
+}
